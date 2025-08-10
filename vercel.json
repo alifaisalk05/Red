@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "telegram-join-page",
+  "builds": [
+    { "src": "Redirect.html", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "/Redirect.html" }
+  ]
+}
